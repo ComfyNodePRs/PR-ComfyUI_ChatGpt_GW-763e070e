@@ -1,6 +1,14 @@
 ﻿# ComfyUI ChatGPT GW
 
-通过固定中转站调用 ChatGPT 模型的 ComfyUI 提示词处理节点。
+通过 API 中转站调用 ChatGPT / Grok 模型的 ComfyUI 自定义节点，支持提示词处理、图片生成与编辑、视频生成与处理。
+
+## API Key 与接口说明
+
+- **使用默认服务**：如需使用本项目的大模型功能，请前往 [Lumuyi API 中转站](https://api.lumuyi.online/) 购买 API Key，并填写到节点的 `api_key` 中。本项目代码按 MIT 许可证开源，API 调用费用由服务商另行收取。
+- **关闭相关功能**：不需要大模型功能时，可在 ComfyUI 工作流中禁用或移除相关节点，并按需调整下游连接，无需购买 API Key。
+- **使用其他服务**：也可以自行修改 `nodes.py` 中的 `API_BASE_URL`，更换为兼容的接口地址，并使用对应服务商的 API Key；修改后需重启 ComfyUI。地址应填写服务根地址（如 `https://api.example.com`），代码会自动拼接 `/v1/...` 路径。
+
+> 更换服务时，请确认所需模型、接口路径和响应格式兼容。GPT Image 2 使用 Sub2API 异步图片接口，视频节点使用相应的任务及成品下载接口；这些功能并非所有 OpenAI 兼容服务都支持。GPT Image 2 的结果图片域名还需与 `IMAGE_PUBLIC_HOST` 配置一致。
 
 ## 功能
 
