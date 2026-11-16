@@ -1,0 +1,18 @@
+[project]
+name = "chatgpt-gw"
+version = "0.1.0"
+description = "ComfyUI nodes for ChatGPT and Grok prompt, image, and video workflows via an OpenAI-compatible gateway."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["numpy", "Pillow", "torch"]
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/leisongde/ComfyUI_ChatGpt_GW"
+Documentation = "https://github.com/leisongde/ComfyUI_ChatGpt_GW#readme"
+Issues = "https://github.com/leisongde/ComfyUI_ChatGpt_GW/issues"
+
+[tool.comfy]
+PublisherId = "leisongde"
+DisplayName = "ComfyUI ChatGPT GW"

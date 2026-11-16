@@ -1,0 +1,4 @@
+# Keep development files on GitHub, but exclude them from Registry packages.
+.github/
+tests/
+node.zip
